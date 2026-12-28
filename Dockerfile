@@ -1,6 +1,6 @@
 # Pinned to the exact digest verified healthy on Railway (equals :latest / 2.9.1 as
 # of 2026-07-31). Avoids :latest tag drift between builds.
-FROM denho/faved@sha256:f63ee05ff4fb52e7d138fe14b299466acdc72c4b1f28168aa9aef980fe4d091a
+FROM denho/faved@sha256:b0b9f0d7818ea1b66887104a7bb2611716ae7f597586a0876afce7840131801d
 
 EXPOSE 80
 
